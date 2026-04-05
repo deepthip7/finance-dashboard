@@ -1,16 +1,93 @@
-# React + Vite
+Finance Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Finance Dashboard built using React + Tailwind CSS to track income, expenses, and balance with interactive charts and admin controls.
 
-Currently, two official plugins are available:
+Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+ Dashboard Overview
+* Summary cards for:
+ Income
+ Expense
+ Balance
+ Clean and responsive UI
 
-## React Compiler
+ Visualizations
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Pie Chart → Income vs Expense breakdown (categorical visualization)
+* Line Chart → Expense over time (time-based visualization)
 
-## Expanding the ESLint configuration
+ Transactions
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* View all transactions in a table
+* Search by category
+* Filter by:
+  * All
+  * Income
+  * Expense
+
+ Data Persistence
+
+* Uses local_Storage
+* Data remains after page refresh
+
+Dark Mode
+* Toggle between Dark / Light mode
+
+ Export Functionality:-
+*Export transactions as:
+  CSV file
+  JSON file
+
+Tech Stack
+
+* React 
+* Tailwind CSS
+* Recharts (for charts)
+* Local_Storage
+
+ Project Structure
+
+src/
+│── components/
+│   ├── SummaryCards.jsx
+│   ├── TransactionTable.jsx
+│   ├── Charts.jsx
+│   ├── Insights.jsx
+│   ├── RoleSwitcher.jsx
+│
+│── data/
+│   └── transactions.js
+│
+│── App.jsx
+│── main.jsx
+
+Getting Started
+
+1.Clone the repository
+git clone <your-repo-link>
+cd finance_dashboard
+2. Install dependencies
+ npm install
+3. Run the project
+npm run dev
+
+How It Works?
+
+* Transactions are stored in **state + local_Storage**
+* Charts dynamically update based on transaction data
+* Admin actions modify state → UI updates instantly
+
+Optional Enhancements Implemented
+
+✔ Dark Mode
+✔ Data persistence (local_Storage)
+✔ Export (CSV & JSON)
+✔ Role-based UI
+✔ Advanced filtering
+
+Future Improvements
+
+* Delete transaction with confirmation
+* Category-wise charts
+* Backend integration (API)
+* Authentication
