@@ -8,7 +8,7 @@ A fully interactive **Finance Dashboard** built using **React + Tailwind CSS**. 
 
 ### Dashboard Overview
 
-* **Summary Cards:** Quick glance at:
+* **Summary Cards:**
 
   * **Total Income:** Total money received
   * **Total Expense:** Total money spent
