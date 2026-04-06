@@ -56,6 +56,25 @@ A fully interactive **Finance Dashboard** built using **React + Tailwind CSS**. 
   * **JSON file** for integration or backups
 
 ---
+### Screenshots
+![Dark mode](https://github.com/user-attachments/assets/db0801cf-736b-47e2-ad3e-8b5bbaafb2ca)
+
+![Dark mode](https://github.com/user-attachments/assets/446b69ec-13ed-4c08-8a94-09f133bfc03c)
+
+![Dark mode](https://github.com/user-attachments/assets/aa74689b-9130-4b58-b3ad-05e746369fbe)
+
+![Add transaction for admin](https://github.com/user-attachments/assets/684440df-1231-4628-b86b-2d36389824dc)
+
+![Light mode](https://github.com/user-attachments/assets/c50e58b2-f6fc-47bb-853b-7fd1a5e7f044)
+
+![Light mode](https://github.com/user-attachments/assets/649be471-fae1-4533-9b54-96fc26eb5182)
+
+![Export CSV](https://github.com/user-attachments/assets/0c328ba0-2f71-43f7-bd42-b6ee4eb1518c)
+
+![CSV sheet](https://github.com/user-attachments/assets/6bc0ff73-c494-4abb-b127-87b931e23515)
+
+![Export JSON](https://github.com/user-attachments/assets/c8416c41-ff47-450f-8452-01865e51ddc6)
+
 
 ## Tech Stack
 
